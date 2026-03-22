@@ -23,7 +23,7 @@ jobs:
 
       - name: Run tests
         run: |
-          pytest
+          python -m pytest
 
       - name: Placeholder build step
         run: echo "Building..."
